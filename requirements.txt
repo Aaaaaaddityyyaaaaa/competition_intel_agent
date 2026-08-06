@@ -1,0 +1,16 @@
+requests>=2.31
+pytest>=8.0
+requests-mock>=1.12
+python-dotenv>=1.0
+beautifulsoup4>=4.12
+playwright>=1.40
+seleniumbase==4.51.10
+langchain==1.3.14
+langchain_groq==1.1.3
+langchain-core<2,>=1.4.7
+langgraph>=1.2
+rapidfuzz>=3.6
+fastapi>=0.110
+uvicorn>=0.29
+streamlit>=1.32
+httpx>=0.27

@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "competitive-intel-agent"
+version = "0.1.0"
+description = "Competitive intelligence agent: intake, grounded claim extraction, pain-point clustering, and report generation."
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31",
+    "python-dotenv>=1.0",
+    "beautifulsoup4>=4.12",
+    "playwright>=1.40",
+    "seleniumbase==4.51.10",
+    "langchain==1.3.14",
+    "langchain_groq==1.1.3",
+    "langchain-core>=1.4.7,<2",
+    "langgraph>=1.2",
+    "rapidfuzz>=3.6",
+    "fastapi>=0.110",
+    "uvicorn>=0.29",
+    "streamlit>=1.32",
+    "httpx>=0.27",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "requests-mock>=1.12",
+]
+
+# --- Packaging note ---
+# This project's code imports everything as `from src...` and
+# `from api...` (not the conventional src-layout where "src" is
+# stripped and packages start directly under it) - so the package
+# root setuptools needs to see is the project root itself, with "src"
+# and "api" as top-level importable packages.
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*", "api*"]
+exclude = ["tests*", "frontend*", "data*"]

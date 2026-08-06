@@ -1,0 +1,228 @@
+{
+  "target_company": "Zoho",
+  "competitors": [
+    "Salesforce",
+    "HubSpot",
+    "Pipedrive"
+  ],
+  "claims": [
+    {
+      "company": "Zoho",
+      "dimension": "feature",
+      "sentiment": "positive",
+      "statement": "Zoho offers a native CRM integration with VitalPBX",
+      "sources": [
+        {
+          "quote": "VitalPBX CRM Integration Native integrations connect call activity directly to the CRM platforms sales and support teams already use.",
+          "source_doc_id": "news_zoho_4",
+          "source_url": "https://natlawreview.com/press-releases/vitalpbx-strengthens-crm-workflows-native-zoho-odoo-and-salesforce",
+          "platform": "news"
+        }
+      ],
+      "merged_source_count": 1
+    },
+    {
+      "company": "Zoho",
+      "dimension": "ux",
+      "sentiment": "positive",
+      "statement": "Zoho social is easy to use",
+      "sources": [
+        {
+          "quote": "So far I have enjoyed zoho social. It is easy to use and it has made posting across multiple platforms easier to manage.",
+          "source_doc_id": "trustpilot_zoho_3",
+          "source_url": "https://www.trustpilot.com/review/zoho.com",
+          "platform": "trustpilot"
+        }
+      ],
+      "merged_source_count": 1
+    },
+    {
+      "company": "Zoho",
+      "dimension": "support",
+      "sentiment": "positive",
+      "statement": "Zoho has a free version to try the tool out before committing",
+      "sources": [
+        {
+          "quote": "So far I have enjoyed zoho social. It is easy to use and it has made posting across multiple platforms easier to manage. I also love that there is a free version to try the tool out before committing and the pricing is clear and transparent.",
+          "source_doc_id": "trustpilot_zoho_3",
+          "source_url": "https://www.trustpilot.com/review/zoho.com",
+          "platform": "trustpilot"
+        }
+      ],
+      "merged_source_count": 1
+    },
+    {
+      "company": "Salesforce",
+      "dimension": "feature",
+      "sentiment": "positive",
+      "statement": "Salesforce has an agentic AI platform called Agentforce",
+      "sources": [
+        {
+          "quote": "The Defense Department approved Salesforce\u2019s enterprise agentic AI platform \u2014 Agentforce 360 \u2014 to securely store and process high-sensitivity workloads with Controlled Unclassified Information (CUI) and unclassified National Security Systems (NSS) data.",
+          "source_doc_id": "news_salesforce_12",
+          "source_url": "https://defensescoop.com/2026/08/05/salesforce-plans-deliver-newly-authorized-ai-agents-across-dod/",
+          "platform": "news"
+        }
+      ],
+      "merged_source_count": 1
+    },
+    {
+      "company": "Salesforce",
+      "dimension": "ux",
+      "sentiment": "negative",
+      "statement": "Salesforce platform is difficult to navigate",
+      "sources": [
+        {
+          "quote": "Wisconsin used them to create the application portal (LicensE). It is the worst to navigate.",
+          "source_doc_id": "trustpilot_salesforce_1",
+          "source_url": "https://www.trustpilot.com/review/salesforce.com",
+          "platform": "trustpilot"
+        }
+      ],
+      "merged_source_count": 1
+    },
+    {
+      "company": "Salesforce",
+      "dimension": "support",
+      "sentiment": "negative",
+      "statement": "Salesforce customer service is unhelpful",
+      "sources": [
+        {
+          "quote": "1) it's almost impossible to reach a human and once you do they can't help you.",
+          "source_doc_id": "trustpilot_salesforce_2",
+          "source_url": "https://www.trustpilot.com/review/salesforce.com",
+          "platform": "trustpilot"
+        }
+      ],
+      "merged_source_count": 1
+    },
+    {
+      "company": "HubSpot",
+      "dimension": "pricing",
+      "sentiment": "negative",
+      "statement": "HubSpot's pricing is too high for small businesses",
+      "sources": [
+        {
+          "quote": "We are being charged approximately A$665 per month including GST for functionality we no longer need.",
+          "source_doc_id": "trustpilot_hubspot_0",
+          "source_url": "https://www.trustpilot.com/review/hubspot.com",
+          "platform": "trustpilot"
+        }
+      ],
+      "merged_source_count": 1
+    },
+    {
+      "company": "HubSpot",
+      "dimension": "support",
+      "sentiment": "negative",
+      "statement": "HubSpot's customer support is poor",
+      "sources": [
+        {
+          "quote": "Hopped on a zoom call the guy Charlie is so stupid. Literally he hung up on us as we asked questions.",
+          "source_doc_id": "trustpilot_hubspot_1",
+          "source_url": "https://www.trustpilot.com/review/hubspot.com",
+          "platform": "trustpilot"
+        }
+      ],
+      "merged_source_count": 1
+    },
+    {
+      "company": "HubSpot",
+      "dimension": "ux",
+      "sentiment": "negative",
+      "statement": "HubSpot's platform is bulky and complicated",
+      "sources": [
+        {
+          "quote": "It is bulky, not user-friendly, and they do not notify you of auto billing.",
+          "source_doc_id": "trustpilot_hubspot_3",
+          "source_url": "https://www.trustpilot.com/review/hubspot.com",
+          "platform": "trustpilot"
+        }
+      ],
+      "merged_source_count": 1
+    },
+    {
+      "company": "Pipedrive",
+      "dimension": "feature",
+      "sentiment": "positive",
+      "statement": "Pipedrive's CRM platform is easy to use and has a visually-driven sales pipeline management",
+      "sources": [
+        {
+          "quote": "Pipedrive offers a visually-driven CRM platform that excels in sales pipeline management, with a focus on ease of use.",
+          "source_doc_id": "news_pipedrive_4",
+          "source_url": "https://www.techradar.com/reviews/pipedrive-crm-review",
+          "platform": "news"
+        }
+      ],
+      "merged_source_count": 1
+    },
+    {
+      "company": "Pipedrive",
+      "dimension": "feature",
+      "sentiment": "positive",
+      "statement": "Pipedrive's platform is robust and has a straightforward learning curve",
+      "sources": [
+        {
+          "quote": "I absolutely LOVE this CRM. It's nearly perfect for my needs. Very robust but a pretty easy straightforward learning curve.",
+          "source_doc_id": "trustpilot_pipedrive_2",
+          "source_url": "https://www.trustpilot.com/review/pipedrive.com",
+          "platform": "trustpilot"
+        }
+      ],
+      "merged_source_count": 1
+    },
+    {
+      "company": "Pipedrive",
+      "dimension": "support",
+      "sentiment": "positive",
+      "statement": "Pipedrive's customer support is helpful",
+      "sources": [
+        {
+          "quote": "The customer service team is very helpful and always looking to ensure we are getting the most out of the platform.",
+          "source_doc_id": "trustpilot_pipedrive_3",
+          "source_url": "https://www.trustpilot.com/review/pipedrive.com",
+          "platform": "trustpilot"
+        }
+      ],
+      "merged_source_count": 1
+    }
+  ],
+  "pain_point_clusters": [
+    {
+      "label": "Difficult platform",
+      "companies": [
+        "HubSpot",
+        "Salesforce"
+      ],
+      "is_domain_wide": false,
+      "claims": [
+        "Salesforce platform is difficult to navigate",
+        "HubSpot's platform is bulky and complicated"
+      ]
+    },
+    {
+      "label": "Poor customer service",
+      "companies": [
+        "HubSpot",
+        "Salesforce"
+      ],
+      "is_domain_wide": false,
+      "claims": [
+        "Salesforce customer service is unhelpful",
+        "HubSpot's customer support is poor"
+      ]
+    },
+    {
+      "label": "Unaffordable pricing",
+      "companies": [
+        "HubSpot"
+      ],
+      "is_domain_wide": false,
+      "claims": [
+        "HubSpot's pricing is too high for small businesses"
+      ]
+    }
+  ],
+  "rejected_claims": [],
+  "errors": []
+}

@@ -46,7 +46,7 @@ def search_company(sb, company_name):
 def scrape_reviews(company_name):
     """Load one public Trustpilot company page in a standard browser session."""
     try:
-        with SB(uc = True , test=True, ad_block=True) as sb:
+        with SB(uc = True , test=True, ad_block=True ,headless=True) as sb:
             LOGGER.info("Searching Trustpilot for '%s'", company_name)
             sb.activate_cdp_mode()
             company_url = search_company(sb, company_name)
